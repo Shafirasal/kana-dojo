@@ -1102,6 +1102,12 @@ const baseThemeSets: BaseThemeGroup[] = [
         mainColor: 'oklch(72.0% 0.145 330.0 / 1)',
         secondaryColor: 'oklch(60.0% 0.075 260.0 / 1)',
       },
+      {
+        id: 'melonpan',
+        backgroundColor: 'oklch(36.0% 0.030 200.0 / 1)',
+        mainColor: 'oklch(88.0% 0.090 150.0 / 1)',
+        secondaryColor: 'oklch(85.0% 0.080 70.0 / 1)',
+      },
     ],
   },
   {
